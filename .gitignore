@@ -1,0 +1,11 @@
+wp-config.php
+*.zip
+*.wpress
+*.tar.gz
+*.log
+.DS_Store
+node_modules/
+vendor/
+cache/
+wp-content/cache/
+wp-content/uploads/cache/
